@@ -2,9 +2,9 @@ Bienvenido al Wiki de Link-Beats // Vinyl Store
 
 # Miembros
 
-1)David Restrepo Ramirez
-2)Pablo Soto Calle
-3)Juan Felipe López Gutiérrez
+* 1)David Restrepo Ramirez
+* 2)Pablo Soto Calle
+* 3)Juan Felipe López Gutiérrez
 
 # Descripción
 
