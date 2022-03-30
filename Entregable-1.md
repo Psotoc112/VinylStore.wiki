@@ -7,7 +7,8 @@ El proyecto consiste en un e-commerce dedicado a la venta de vinilos de manera s
 # 3. Diagrama clases
 
 # 4. Diagrama arquitectura
-![ARQUITECTURA-VINYL drawio](https://user-images.githubusercontent.com/68828858/160747137-68b7f86d-452f-4e94-910a-cf0dd574b7ea.png)
+
+![ARQUITECTURA-SVG drawio](https://user-images.githubusercontent.com/68828858/160747241-a7f57b46-da26-4004-b29b-5629d2810ed9.svg)
 
 
 
