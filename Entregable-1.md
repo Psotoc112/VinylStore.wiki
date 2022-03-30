@@ -6,6 +6,9 @@ El proyecto consiste en un e-commerce dedicado a la venta de vinilos de manera s
 
 # 3. Diagrama clases
 
+![Diagrama Clases-vynil1 drawio](https://user-images.githubusercontent.com/68828858/160750093-5226be34-fbbc-4a8a-a183-eb85d8145dc5.png)
+
+
 # 4. Diagrama arquitectura
 
 
